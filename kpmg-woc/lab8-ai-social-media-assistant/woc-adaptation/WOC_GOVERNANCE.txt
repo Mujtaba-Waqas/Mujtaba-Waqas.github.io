@@ -1,0 +1,4 @@
+Proposed classroom rules
+The Support Lead owns FAQ accuracy and approval. The IT Manager owns access, vendor configuration, logs, incidents, and rollback. Staff make financial and safety decisions. No autonomous publishing or transactional action. Use only fictional examples and aggregate course data in the classroom prototype. Provide a manual path and accessible wording. Maintain a prompt version log and review errors weekly during the pilot.
+
+Any operational retention interval is a proposal requiring approval. Proposed pilot logs retain only the minimum needed fields for 90 days, followed by deletion or aggregation. Customer photos are out of the initial CRM pilot. Optional image experiments use nonpersonal test objects and separate consent and privacy review before any real-user trial.

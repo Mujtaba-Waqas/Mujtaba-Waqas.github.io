@@ -1,0 +1,14 @@
+{
+  "tickets": 800,
+  "mean_resolution_hours": 15.257624999999997,
+  "satisfaction_mean": 2.998220640569395,
+  "satisfaction_responses": 562,
+  "missing_satisfaction": 238,
+  "email_instagram_tickets": 483,
+  "email_instagram_share": 0.60375,
+  "rental_registration_tickets": 495,
+  "rental_registration_share": 0.61875,
+  "fee_waiver_disputes": 67,
+  "disputes": 113,
+  "waiver_rate_among_disputes": 0.5929203539823009
+}

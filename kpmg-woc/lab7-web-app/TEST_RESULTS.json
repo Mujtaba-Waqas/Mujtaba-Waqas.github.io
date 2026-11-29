@@ -1,0 +1,72 @@
+{
+  "executed_on": "2026-11-27",
+  "method": "Node JavaScript execution with minimal DOM test doubles. Browser rendering and layout could not be tested because the installed browser binary is unavailable and download was blocked. These checks do not establish browser compatibility, accessibility, production controls or generative-AI performance.",
+  "checks": [
+    {
+      "test": "Routing: Restricted request",
+      "passed": true
+    },
+    {
+      "test": "Routing: Safety escalation",
+      "passed": true
+    },
+    {
+      "test": "Routing: Financial review",
+      "passed": true
+    },
+    {
+      "test": "Routing: Human assistance",
+      "passed": true
+    },
+    {
+      "test": "Routing: Live data verification",
+      "passed": true
+    },
+    {
+      "test": "Routing: Live data verification",
+      "passed": true
+    },
+    {
+      "test": "Routing: Expert review",
+      "passed": true
+    },
+    {
+      "test": "Routing: Approved information",
+      "passed": true
+    },
+    {
+      "test": "Short text blocks review",
+      "passed": true
+    },
+    {
+      "test": "New synthetic ticket",
+      "passed": true
+    },
+    {
+      "test": "No-send disclosure",
+      "passed": true
+    },
+    {
+      "test": "Financial handoff owner",
+      "passed": true
+    },
+    {
+      "test": "Search isolates new record",
+      "passed": true
+    },
+    {
+      "test": "Real record request blocked",
+      "passed": true
+    },
+    {
+      "test": "No external request APIs",
+      "passed": true
+    },
+    {
+      "test": "No dynamic HTML injection",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

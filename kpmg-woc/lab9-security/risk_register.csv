@@ -1,0 +1,9 @@
+Risk_ID,Risk,Likelihood_1_to_5,Impact_1_to_5,Owner,Proposed_Control,Verification,Proposed_Residual_Risk,Inherent_Score
+R1,Former seasonal staff retain customer access,3,4,IT Manager,"Individual accounts, MFA, role restrictions, same-day leaver checklist, weekly access review",Test that a revoked account cannot log in,Medium,12
+R2,AI invents availability or unsafe gear guidance,4,5,Support Lead,"Approved FAQ sources, no live-stock claims, staff review, safety and uncertainty escalation",Run unavailable-stock and damaged-gear scenarios before release,Medium,20
+R3,Customer data leaks through prompts or exports,3,5,IT Manager,"Minimum fields, restricted exports, approved vendor terms, no personal data in classroom demo",Test roles and export restrictions with synthetic records,Medium,15
+R4,Prompt injection bypasses rules or reveals records,3,4,IT Manager,"Treat customer text as untrusted, isolate instructions, no record retrieval in prototype, staff approval",Execute bypass and data-exfiltration tests,Medium,12
+R5,Vendor outage or lock-in blocks support,3,3,IT Manager,"Document manual queue, periodic export, migration and restore exercise, vendor service review",Recover a synthetic export and rehearse fallback,Medium,9
+R6,Unauthorized fee waiver changes revenue or fairness,3,4,Support Lead,"Human decision, documented reason, approved financial permissions and review log",Verify demo cannot waive fees and staff approvals are recorded,Low,12
+R7,Prototype data mistaken for live service,3,4,Project Lead,"Visible simulation labels, no external sends, synthetic workflow records, distinguish historical aggregates",Check every demo screen and slide for provenance,Low,12
+R8,Poor adoption leaves duplicate channel work,4,3,Support Lead,"One queue policy, staff champions, paid training time, parallel-run exit criteria",Review weekly queue coverage and staff feedback,Medium,12
