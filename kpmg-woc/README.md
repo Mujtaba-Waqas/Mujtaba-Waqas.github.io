@@ -41,3 +41,34 @@ From this folder, run `python3 analysis/analyze.py` with pandas and matplotlib i
 ## Remaining external verification
 
 The team must open and resave the portable workbook in Tableau, export a full-resolution dashboard screenshot, supply the Thunkable project link and remaining screen captures, run any required WOC ChatGPT Project tests, review the new risk register, publish the files, and deliver the live presentation. The task guide outside the public upload folder provides the submission steps. No Canvas submission or peer rating is claimed here.
+
+
+## KPMG Sponsored WOC Consulting Project
+
+**Team:** Wasatch Customer Intelligence  
+**Track:** B — AI and Analytics  
+**Members:** Mujtaba Waqas, Ivy Liu, Brissia Lozano, and Jazmin Fabian
+
+### Business Problem
+
+Wasatch Outfitters Collective handles customer support across
+disconnected channels. Email and Instagram account for 483 of
+800 support tickets (60.4%) and average approximately 24 hours
+to resolve.
+
+### Recommendation
+
+WOC should pilot a centralized CRM, shared FAQ content, and
+staff-reviewed AI assistance, while retaining human decisions
+for disputes, equipment safety, and live availability.
+
+### Project Files
+
+The project folder contains artifacts from Labs 2, 3, 7, 8,
+9, and 10, along with data analysis, a prototype, risk register,
+implementation roadmap, and executive presentation.
+
+- [Project overview and lab artifacts](kpmg-woc/README.md)
+- [Executive recommendation](kpmg-woc/final-recommendation/Executive_Recommendation.pdf)
+- [Presentation](kpmg-woc/presentation/README.md)
+- [WOC support demonstration](kpmg-woc/lab7-web-app/woc-final/index.html)
