@@ -1,51 +1,105 @@
-# WOC executive presentation speaker notes
+# Speaker notes for the current 17 page deck
 
-Speaking assignments are proposed until the team confirms them. Confirm the instructor time limit.
+These notes follow the uploaded PDF and correct unsupported shorthand while the editable slides are revised. They replace the earlier 12-slide notes. Proposed speakers must be confirmed by the team.
 
-## Slide 1 WOC customer support
+## PDF page 1 Consulting title and question
 
-Mujtaba. State the recommendation and identify Wasatch Customer Intelligence, Track B. This is a practical pilot for the fictional client, not a deployed solution. Sources: WOC case, original proposal and supplied CSV.
+Proposed speaker: Mujtaba
 
-## Slide 2 Most contacts use the slowest channels
+Introduce the fictional WOC client and team. The business question concerns analytics, customer data and responsible AI. State the recommendation briefly even though the deck places it on page 2.
 
-Mujtaba. The problem is a service gap on the channels customers actually use. Emphasize elapsed resolution, not first response. Channel differences do not establish causation. Staffing and topic mix are not measured. Source: data/channel_summary.csv and WOC case.
+## PDF page 2 Recommendation and strategic rationale
 
-## Slide 3 Who needs the workflow to improve
+Proposed speaker: Mujtaba
 
-Mujtaba. Explain why this problem matters strategically. The goal is service consistency and staff time for outdoor expertise. Benefits are proposed, not measured. Stakeholders and pain points come from the supplied Track B case.
+Recommend a limited CRM and FAQ pilot, with staff reviewing AI drafts. Strategic value is more consistent service, less repeated drafting and clearer management information. Describe these as expected benefits, not measured results.
 
-## Slide 4 Dashboard evidence supports a shared queue
+## PDF page 3 Channel diagnosis
 
-Ivy. Show the actual Tableau artifact on the left and explain the decision supported by the channel comparison. The source preview is genuine but only 384 pixels, so replace it with a full-resolution Tableau export after opening the workbook. The complete reconstructed chart and canonical data accompany the repo. Fee waivers are N/A for all non-disputes. Descriptive comparisons cannot establish cause. Sources: original_lab2.twb, channel_summary.csv, topic_waiver_summary.csv.
+Proposed speaker: Mujtaba
 
-## Slide 5 A shared owner changes the support process
+Email and Instagram account for 483 of 800 tickets, or 60.4%. Mean resolution is 23.56 and 24.61 hours. These are averages of elapsed resolution time, not first response or labor. Topic mix and staffing are not controlled.
 
-Brissia. The current map derives from the case narrative. Separate inboxes cause fragmented information in the case, but the dataset alone does not prove every delay. Compare the proposed shared CRM, approved knowledge, explicit escalation and consistent record. Sources: final-recommendation/PROCESS_DESIGN.md and original Lab 7 report. No workflow study or production implementation is claimed.
+## PDF page 4 Stakeholders
 
-## Slide 6 The FAQ prototype keeps human help visible
+Proposed speaker: Mujtaba
 
-Brissia. Show the genuine supplied home screenshot. The original report describes Data Viewer List, row ID, app variable and reusable detail screen. The Share link still needs to be supplied and retested. The final web extension is separate new work. Source: Lab3_Original_Report.docx and WOC_Home.png. Contact details shown in original screens are demonstration values.
+Explain customer consistency, shared context for support staff, insight for marketing and a measured rollout for leadership. Hand over to Ivy for the dashboard evidence.
 
-## Slide 7 SaaS is the first deployment option to test
+## PDF page 5 Dashboard view with topic interpretation
 
-Brissia. This is a desk evaluation, not a completed vendor trial. Official sources checked November 27: https://www.zoho.com/desk/ ; https://help.zoho.com/portal/en/kb/desk/support-channels/instant-messaging/instagram/articles/integrating-instagram-with-zoho-desk ; https://www.freshworks.com/freshdesk/omni/pricing/ ; https://partnersupport.freshworks.com/support/solutions/articles/50000011280-connect-your-instagram-business-account-with-freshdesk-omni . No current list price is used as a WOC quote. Selected plan, Meta eligibility, usage, role controls, exports and terms require validation.
+Proposed speaker: Ivy
 
-## Slide 8 AI must earn a bounded role in the workflow
+The displayed chart is channel volume, while the current paragraph describes topic volume. Correct the pairing in the editable deck. Rental Availability has 329 tickets and disputes 113, with 67 waivers. This does not establish automatic stock-answer eligibility or unfair decision making.
 
-Brissia. Present the actual Lab 8 failure without relabeling it a WOC test. The documented added rule keeps internal guidance in Review status unless public disclosure is needed. The classifier is unrelated to FAQ generation. Its scores are not accuracy estimates. Unknown input was assigned Shoe at 63%. Staff review drafts and decide disputes, safety and live availability. Sources: original Lab 8 report, original Lab 10 PDF, lab7-web-app/TEST_RESULTS.json.
+## PDF page 6 Resolution time comparison
 
-## Slide 9 Priority risks have named controls and owners
+Proposed speaker: Ivy
 
-Jazmin. Explain business harm and the practical control for each risk. This register is new final-project work because original Lab 9 was not available. Ratings are judgments, not incident frequencies. Pause affected assistance after critical safety/privacy failures, use manual support, investigate and retest before approval to restart. Source: lab9-security/risk_register.csv.
+Explain that Email and Instagram are slow in mean resolution terms. Do not say callers received their first answer in two hours, that every digital customer waited a day, or that Web Form is slow. Report missing satisfaction and absent first-response/labor measures.
 
-## Slide 10 Prototype demonstration and human handoff
+## PDF page 7 Dashboard view with channel interpretation
 
-Brissia. Demonstrate the actual HTML file or verified Pages URL. Allow about 60 to 90 seconds within the instructor time limit. It uses fixed rules, not generative AI. New records are in-memory only. No sending, booking, payment or live inventory exists. Browser visuals still need testing and actual screenshots/recording as fallback. Sources: lab7-web-app/woc-final/index.html, PROMPT_AND_ITERATION_LOG.md and DEMO_SCRIPT.md.
+Proposed speaker: Ivy
 
-## Slide 11 Rollout follows measurable decision gates
+The displayed treemap is topic and fee-waiver volume, while the current paragraph describes channels. Correct the pairing. N/A applies to non-disputes and is not a denied waiver. The management decision is to standardize information and investigate the large digital-channel service gap.
 
-Jazmin. Targets are proposals. Email 20% reduction means 18.84 hours and Instagram 19.69. No material quality decline is allowed, with definition agreed before pilot. Compare similar topics and periods. Collect first-response and active handling timestamps prospectively. Give staff protected training time and retire duplicate trackers only after verified handoff. Source: implementation_roadmap.csv and IMPLEMENTATION_AND_GOVERNANCE.md.
+## PDF page 8 Current and proposed process
 
-## Slide 12 A measured CRM pilot is the defensible next step
+Proposed speaker: Brissia
 
-Ivy. Close with the decision and invite questions. Three pilot users and all staffing hours/rates are assumptions. The CRM allowance excludes the separate classifier scenario, ongoing subscriptions, taxes and unquoted expanded integration. The optional classifier has about 17.1 years of simple recovery before recurring cost under favorable assumptions. Capacity value is not cash savings. Sources: PLATFORM_EVALUATION.md and original Lab 10 PDF.
+Compare separate inboxes and scattered information with a shared ticket owner, approved knowledge and human review. This is a proposed case-based process, not an observed production deployment.
+
+## PDF page 9 Mobile FAQ
+
+Proposed speaker: Brissia
+
+Show the manually built WOC FAQ app and its human-help interaction. The supplied URL is a Thunkable copy/share link. Test the actual navigation, shared-sheet data and access before relying on it in class. Demonstration contact details are not production contacts.
+
+## PDF page 10 Technology evaluation criteria
+
+Proposed speaker: Brissia
+
+Explain cost, fit, scale and risk. The supporting written evaluation considers Zoho Desk and Freshdesk Omni, but the current slide does not name the alternatives. Make a provisional platform choice visible and keep pricing and capabilities subject to actual trial and quote.
+
+## PDF page 11 WOC AI drafting examples
+
+Proposed speaker: Brissia
+
+The uploaded PDF contains two WOC output screenshots: an Instagram rental post and a corporate-event email draft. The first shows organization/governance source references and flags missing prices. The second requests staff follow-up without dates or quoted packages. These are examples, not proof of reduced response time or a full four-case suite. Apply the original university Lab 8 lesson about separating public copy from internal review. Staff must verify stock, fees, events and safety.
+
+## PDF page 12 Risk controls and owners
+
+Proposed speaker: Jazmin
+
+Explain the three prioritized risks, their proposed 1 to 5 likelihood/impact ratings and named operational controls. These are judgments and proposed controls, not measured frequencies or implemented safeguards. Keep sensitive data out of unapproved AI services.
+
+## PDF page 13 WOC Connect introduction
+
+Proposed speaker: Brissia
+
+Introduce WOC Connect as a proof of concept. The current slide has no clickable prototype link. Open the verified actual HTML before presenting. Confirm with Brissia which queue, draft and review functions the current version actually implements. Simulated AI and channels must be labeled.
+
+## PDF page 14 WOC Connect demonstration screenshot
+
+Proposed speaker: Brissia
+
+Show the actual app or a genuine recording. The View Interactive Prototype link is still a placeholder in this PDF. Replace it with a verified destination. The separate Drive image/media link is not itself proof of a working hosted app. The screenshot shows historical aggregates and synthetic workflow counts. Do not reuse the earlier prototype's 16 logic checks as validation of this changed app.
+
+## PDF page 15 Rollout and proposed targets
+
+Proposed speaker: Jazmin
+
+Describe relative phases after approval, operational owners, acceptance gates and training champions. A 20% reduction from baseline implies approximately 18.84 Email hours and 19.69 Instagram hours, as proposed targets. Compare similar topics and periods and monitor quality. Give staff protected training time.
+
+## PDF page 16 Pilot decision and assumptions
+
+Proposed speaker: Ivy (confirm)
+
+Explain the illustrative $1,150 first-month CRM allowance: $1,000 internal labor value and $150 tools under stated assumptions. Separate it from the optional classifier pilot at $5,045 and illustrative $295 annual capacity value. These are different scopes and no savings have been realized.
+
+## PDF page 17 Conclusion
+
+Proposed speaker: Mujtaba (confirm)
+
+Close with a measured CRM pilot and staff oversight. Correct the displayed shorthand verbally: Email/Instagram tickets average about a day to resolution, and rental inquiries are a priority for FAQs plus verified live-data workflows. No claim that all 41.1% of rental questions are automatically answerable is supported. Invite questions.

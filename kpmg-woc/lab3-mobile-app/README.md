@@ -1,9 +1,9 @@
-# Lab 3 mobile FAQ prototype
+# WOC mobile FAQ evidence
 
-The original report describes a manually built Thunkable app using a Google Sheet, Data Viewer List, row ID, app variable, reusable FAQ details screen, and a Still Need Help interaction. Supplied screenshots document the home topic menu, class-registration detail with support contact visible, and a late-fee detail with a human-help button.
+The original report and screenshots document a manually built Thunkable FAQ app with a shared sheet, topic selection, a reusable detail screen and a human-help interaction.
 
-These screenshots establish interface evidence, not a fresh test of the live share link. The support email and phone shown are demonstration values. They must not be represented as WOC production contacts.
+The current 17-page deck supplies this [Thunkable copy/share link](https://x.thunkable.com/copy/3ea49c29d6820e7f1fe670f6f8f4b2c1). It is not a verified deployed mobile runtime. Test the link and each topic, Still Need Help and Back to Home in the actual project before class.
 
-Required team follow-up: paste the actual WOC Thunkable Share link below and capture the remaining topic screens or demonstrate that the reusable screen correctly loads all five topics. Test home navigation, each topic, Still Need Help, and Back to Home. Do not regenerate the original Thunkable app with AI because its lab required manual construction.
+The supplied PDF page 9 also links to [Drive media](https://docs.google.com/file/d/1NZIB2kcTfkrJ4UtbBk39q9QlwQG_SJRF/preview). Permissions and content reachability were not tested here. The original report and offline screenshots remain useful without external accounts. Original contact details are demonstration values.
 
-**WOC Thunkable project share link: not present in supplied materials.**
+This app is distinct from WOC Connect and the final web adaptation. Preserve its manual-build provenance. The original lab prohibited AI app generation.

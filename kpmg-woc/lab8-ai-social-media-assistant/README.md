@@ -1,9 +1,12 @@
-# Lab 8 original evidence and WOC application
+# AI drafting evidence
 
-Lab8_Original_University_Report.docx contains the genuine ChatGPT Project configuration, knowledge description, workflow, four platform tests, and an actual failure/change/rerun sequence. The organization is the University of Utah, not WOC.
+Two distinct evidence sets are retained.
 
-Observed failure: the Facebook draft put internal privacy guidance into public Post Copy. The documented fix instructs the assistant to keep internal review guidance in Review status, unless public disclosure is specifically requested. WOC can apply the same output boundary when staff review support or social drafts. Required customer disclosures must still appear when appropriate.
+1. The original University of Utah Lab 8 report and evidence PDF document reusable knowledge, four platform scenarios and a genuine public-copy/internal-review instruction failure and corrected rerun. They remain university examples.
+2. Physical page 11 of the latest WOC presentation contains two WOC-specific outputs: an Instagram rental draft and a corporate-event email draft. The actual embedded screenshots are extracted unchanged into [woc-adaptation](woc-adaptation/README.md), with their source and limits recorded.
 
-woc-adaptation contains new WOC Project instructions, a factual case brief, proposed governance rules, and four test prompts. These are ready to configure, but no WOC ChatGPT Project run or screenshot is claimed. Brissia should run them inside a new WOC Project if WOC-specific evidence is required. Preserve source links, inputs, outputs, human edits, and any actual defect. Do not invent a failure to satisfy a checklist.
+The repository screenshot also shows a later Lab 8 evidence file at the repository root. Preserve that teammate-created file. Its complete filename and full contents were not provided for this update, so the two extracted outputs do not substitute for inspecting it.
 
-The final prototype also executes deterministic WOC escalation tests. Those tests are evidence about a rule engine, not generative-AI reliability. The final slide identifies these evidence boundaries.
+The WOC instruction/knowledge files and FOUR_PROJECT_TESTS.md are still prepared configuration and test inputs. Two output screenshots do not establish completion of all four specified scenarios or a WOC failure/change/rerun. The original university failure may support a clearly identified transferable lesson. Add actual WOC negative-test evidence if required by the rubric, rather than inventing a defect.
+
+No elapsed response-time improvement, engagement uplift, full integration or production deployment has been measured by these examples. Staff approve drafts, live facts and any financial or safety decision.

@@ -1,19 +1,19 @@
-# Final rubric evidence map
+# Rubric map for the current 17 page presentation
 
-The detailed point rows sum to 15 repository points and 85 presentation points. The supplied material also contains a 20/80 summary, older paper/interview rubrics, and conflicting milestone numbering. This map follows the detailed 15/85 WOC rubric and the user's six-lab list. Obtain instructor clarification for conflicting requirements; no interview or paper requirement has been assumed away.
+The detailed assignment specifies a 15-point repository and 85-point live presentation. Use physical PDF pages, not repeated old footer numbers. The course text also contains conflicting paper/interview and milestone references; confirm their applicability with the instructor.
 
-| Criterion | Points | Evidence | External check remaining |
-|---|---:|---|---|
-| A1 progressive work | 5 | Original lab files, source manifest and truthful provenance note | Inspect actual repository history. New commits cannot recreate earlier history |
-| A2 structure | 5 | Six requested lab folders and integrated recommendation | Upload and confirm every required file and link is readable |
-| A3 README | 5 | README with track, problem, recommendation and artifact map | Add overview to repository root README without replacing portfolio files |
-| B1 framing | 15 | Slides 1 to 3 and verified data narrative | Team confirm final recommendation |
-| B2 dashboard | 15 | Slide 4, original Tableau preview, editable chart and full reconstructed data chart | Open workbook and export full-resolution Tableau dashboard |
-| B3 process/solution | 15 | Slides 5 to 7, process design, mobile screenshots, CRM comparison | Review platform trial criteria. No actual cloud lab or vendor trial supplied |
-| B4 AI/CRM | 10 | Slide 8, original Lab 8 failure and WOC adaptation, new routing tests | Run WOC Project if instructor requires WOC-specific generative tests |
-| B5 risk | 10 | Slide 9 and new eight-risk register | Jazmin review ratings and attach original Lab 9 if located |
-| B6 prototype | 10 | Slide 10, working WOC HTML, prompt log, test results and screenshots | Host on GitHub and rehearse live or record actual demo |
-| B7 rollout | 5 | Slide 11, phased roadmap, owners and targets | Team accept proposals and link original implementation lab if required |
-| B8 communication | 5 | 12-slide deck, speaker notes and demo fallback | All four teammates rehearse within instructor's time limit |
+| Criterion | Evidence in this project | Current check |
+|---|---|---|
+| A1 progressive work, 5 | Original lab artifacts and actual repository history | Current screenshot shows 24 repository commits. That does not prove semester-long WOC project commits |
+| A2 organization, 5 | Six lab folders, data, executive recommendation, presentation and team root milestone-10 | Verify all current files and source links remotely. Preserve teammate work |
+| A3 README, 5 | Updated Track B problem, recommendation and artifact descriptions | Append WOC navigation to the existing root portfolio README |
+| B1 framing, 15 | Pages 1 to 4 | Recommendation and rationale appear on page 2. Add a brief recommendation to page 1 if required |
+| B2 dashboard, 15 | Pages 5 to 7 and lab2-tableau | Fix channel/topic chart-commentary mismatch. Explain resolution-time and missing-data limits |
+| B3 process/solution, 15 | Pages 8 to 10, original mobile lab, platform-evaluation document | Name and justify the provisional platform on the slide, if required |
+| B4 AI/CRM, 10 | Page 11 WOC output images, original university Lab 8 failure and WOC governance | Add actual WOC negative-test or escalation evidence where required; do not relabel the university test |
+| B5 risk, 10 | Page 12 and eight-risk register | Ratings and controls remain proposed |
+| B6 coded prototype, 10 | Pages 13 to 14 and repository-root milestone-10 | Fix placeholder link and test the current WOC Connect version, including prompt/iteration evidence |
+| B7 rollout, 5 | Page 15 and phased roadmap | Explain training/adoption and proposed metrics |
+| B8 communication, 5 | Entire deck and rehearsal | Correct footer numbering, unsupported shorthand and fit 17 pages within the actual class limit |
 
-The supplied Track B page separately lists Labs 2, 6, 8, 5, 10 and 11, while the user's final collection specifies Labs 2, 3, 7, 8, 9 and 10. The package includes the six requested labs plus platform evaluation and implementation materials to address the final rubric. It does not manufacture missing historical Labs 5, 6 or 11.
+Pages 16 and 17 contain the pilot decision, assumptions and closing. A submitted file does not establish live presentation delivery. No full-credit guarantee is made.
