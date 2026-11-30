@@ -2,7 +2,7 @@
 
 The latest supplied team presentation has **17 pages**. [Open the presentation PDF](WOC_Executive_Presentation.pdf).
 
-This replaces the earlier 12-slide draft PDF and slide references. Use physical PDF pages 1 through 17: several slide footers retain old numbers. The latest editable presentation is maintained by the team in Google Slides. No public editing link is supplied here. The older private ChatGPT deck is not the current team version.
+This replaces the earlier 12-slide draft PDF and slide references. Use physical PDF pages 1 through 17: several slide footers retain old numbers. The latest editable presentation is maintained by the team in Google Slides. No public editing link is supplied here.
 
 | Pages | Topic | Proposed presenter |
 |---|---|---|
