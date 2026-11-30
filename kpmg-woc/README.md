@@ -42,3 +42,17 @@ The initial CRM tools/labor allowance and service improvement targets remain pla
 Original lab work and new final integration remain distinct. The original Lab 8 university tests and the new WOC outputs have different organizations and scopes. Original source dates do not establish earlier GitHub commit dates. Preserve actual commits, teammate files and honest attribution. [Prior provenance record](PROGRESS_AND_PROVENANCE.md) and [17-page alignment note](presentation/ALIGNMENT_NOTE.md) document these boundaries.
 
 This documentation update follows the supplied PDF and repository screenshots. A live repository checkout was unavailable, so new source behavior, current file inventory, external link access and current deployment status require direct verification. [Rubric map](RUBRIC_EVIDENCE_MAP.md) identifies coverage and remaining checks.
+## WOC Track B Consulting Project
+
+**Team:** Wasatch Customer Intelligence (Mujtaba Waqas, Ivy Liu, Brissia Lozano and Jazmin Fabian).
+
+WOC should pilot a shared CRM, approved FAQs and staff-reviewed AI drafts. Email and Instagram account for 483 of 800 supplied tickets (60.4%) and average approximately 24 hours to resolution.
+
+- [Project overview and lab artifacts](kpmg-woc/README.md)
+- [Current 17-page team presentation](kpmg-woc/presentation/WOC_Executive_Presentation.pdf)
+- [Presentation page and evidence map](kpmg-woc/presentation/SLIDE_EVIDENCE_MAP.md)
+- [WOC Connect prototype source](milestone-10/)
+- [WOC AI examples](kpmg-woc/lab8-ai-social-media-assistant/woc-adaptation/README.md)
+- [Executive recommendation](kpmg-woc/final-recommendation/Executive_Recommendation.pdf)
+
+These are classroom consulting artifacts. Prototype integration, proposed service targets and realized business results are distinct.
